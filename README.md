@@ -8,7 +8,6 @@
 
 | 源 Key | 名称 | 目标站点 | 爬虫脚本 | 特点 |
 | :--- | :--- | :--- | :--- | :--- |
-| `zhuiying` | **追影影视** | [zhuiying3.cc](https://zhuiying3.cc) | `gaze.js` | 防盗链 MD5 验签与 Base64 解密，直接提取极速直连 m3u8 |
 | `nivod` | **泥视频** | [www.nivod.cc](https://www.nivod.cc) | `nivod.js` | 官方 PC 站直出源，多线路免密直解极速 m3u8，秒开零等待 |
 | `aidianying` | **爱电影** | [kuhh4jo.com](https://kuhh4jo.com) | `aidianying.js` | SHA1(MD5()) 双重验签直连 RESTful API，腾讯云 EdgeOne 蓝光/超清直链免密秒开 |
 | `jinpai` | **金牌影院** | [vv3nwjk.com](https://vv3nwjk.com) | `jinpai.js` | 蓝光原画专线，SHA1(MD5()) 签名直链输出 1080P/720P 多码率 m3u8 |
@@ -54,8 +53,8 @@ https://cdn.jsdelivr.net/gh/wdssll/tvbox-spider-zhuiying@main/config.json
 1. **刷新配置（清除本地缓存）**：
    - 进入 TVBox **【设置】** -> 点击 **【配置地址】** -> 无需修改直接点击 **【确定】**，强制 TVBox 重新向服务器拉取最新配置。
 2. **切换站点源**：
-   - TVBox 首页默认只显示单个站点的影视流（默认排在第一个的「追影影视」）。
-   - 在 TVBox 首页上方点击站点名称（当前显示的 **【追影影视】** 或 **【首页】** 按钮），即可弹出 **【换源 / 站点选择】** 列表，在列表中选中 **【泥视频】** 或 **【爱电影】** 即可切换。
+   - TVBox 首页默认只显示单个站点的影视流（默认排在第一个的「泥视频」）。
+   - 在 TVBox 首页上方点击站点名称（当前显示的 **【泥视频】** 或 **【首页】** 按钮），即可弹出 **【换源 / 站点选择】** 列表，在列表中选中 **【爱电影】** 或其他站点即可切换。
    - 也可以在 **【设置】** -> **【首页数据源】/【默认主页】** 中直接选择对应站点。
 
 ---
@@ -67,23 +66,6 @@ https://cdn.jsdelivr.net/gh/wdssll/tvbox-spider-zhuiying@main/config.json
 ```json
 {
   "sites": [
-    {
-      "key": "zhuiying",
-      "name": "追影影视",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/wdssll/tvbox-spider-zhuiying@main/gaze.js",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "categories": [
-        "电影",
-        "电视剧",
-        "动漫",
-        "综艺",
-        "短剧"
-      ],
-      "ext": "https://zhuiying3.cc"
-    },
     {
       "key": "nivod",
       "name": "泥视频",
